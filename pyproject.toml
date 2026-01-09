@@ -1,0 +1,15 @@
+[project]
+name = "telegram-digest-mcp"
+version = "1.0.0"
+description = "Telegram Digest MCP Server"
+requires-python = ">=3.11"
+dependencies = [
+    "telethon>=1.34.0",
+]
+
+[project.scripts]
+tg-digest = "app.cli:main"
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"

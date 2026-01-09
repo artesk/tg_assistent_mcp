@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "telegram-digest": {
+      "command": "python",
+      "args": ["-m", "app.cli", "serve"],
+      "cwd": "c:\\Users\\kirill\\Documents\\GitHub\\tg_assistent_mcp",
+      "env": {
+        "TELEGRAM_API_ID": "your_api_id",
+        "TELEGRAM_API_HASH": "your_api_hash"
+      }
+    }
+  }
+}
